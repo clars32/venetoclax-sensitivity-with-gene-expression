@@ -1,6 +1,6 @@
 # Ex vivo venetoclax sensitivity in AML (BeatAML2)
 
-BIO 362 final project · Aidan Fewkes & Carter Larsen
+BIO 362 Final Project · Aidan Fewkes & Carter Larsen
 
 Which combination of mutations and gene expression best explains ex vivo venetoclax sensitivity in primary AML
 samples, and is apparent venetoclax resistance just general drug insensitivity? The notebook downloads the public
